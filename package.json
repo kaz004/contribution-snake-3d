@@ -1,0 +1,9 @@
+{
+  "name": "contribution-snake-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}

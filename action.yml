@@ -1,0 +1,25 @@
+name: Contribution Snake 3D
+description: Turn your GitHub contributions into a 3D snake game for your profile
+author: kaz004
+branding:
+  icon: activity
+  color: purple
+inputs:
+  username:
+    description: Whose contributions to draw. Defaults to the owner of the repository.
+  token:
+    description: Token used to read the public contribution calendar
+    default: ${{ github.token }}
+  output:
+    description: Folder for snake-dark.svg and snake-light.svg
+    default: dist
+  snake:
+    description: "Snake colour: purple, blue, pink or orange"
+    default: purple
+  title:
+    description: Heading at the top left
+  subtitle:
+    description: Smaller line under the heading
+runs:
+  using: node24
+  main: src/main.mjs
